@@ -14,6 +14,8 @@ Repository-local durable knowledge lives in this plain Markdown bundle.
 - Auto-memory should contain only short pointers to this index and active context.
 - Shared workspace guidance and cross-repository navigation live in C:/ws/okf/index.md.
 
+Agent rules live in the repository-root `AGENTS.md`.
+
 ## Topics
 
 - [Architecture](architecture.md) - current state of the repository.

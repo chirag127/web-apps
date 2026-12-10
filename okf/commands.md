@@ -16,10 +16,14 @@ The only useful check is listing tracked files:
 git ls-files
 ```
 
-Healthy output today (verified 2026-12-07):
+Healthy output today (verified 2026-12-10):
 
 ```text
+AGENTS.md
 README.md
+okf/architecture.md
+okf/commands.md
+okf/index.md
 ```
 
 Update this note when code and scripts are added.
